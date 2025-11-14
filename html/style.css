@@ -1,0 +1,210 @@
+#cont-wrapper {
+    margin-left: 5vw;
+    margin-top: 80vh;
+    width: 90vw;
+    overflow: hidden;
+    color: white;
+    user-select: none
+}
+
+#cont {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    transition: transform 0.3s ease;
+    width: max-content;
+}
+
+.cell {
+    width: 170px;
+    min-width: 170px;
+    height: 15vh;
+    background-color: #212023;
+    box-shadow:
+        0 0 5px #2D2D2D,
+        0 0 5px #2d2d2d,
+        inset 0 0 5px #2D2D2D;
+    border-radius: 5px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 2.6vh;
+    transition: 
+        color 0.2s ease, 
+        background-color 0.2s ease, 
+        box-shadow 0.2s ease;
+}
+
+
+.cell:hover {
+    background-color: #353436;
+    box-shadow:
+        0 0 5px #2D2D2D,
+        0 0 5px #2d2d2d,    
+        inset 0 0 5px #2D2D2D;
+}
+.btn {
+    width: 5vh;
+    height: 5vh;
+    background-color: #212023;
+    box-shadow:
+        0 0 5px #2D2D2D,
+        0 0 5px #2d2d2d,    
+        inset 0 0 5px #2D2D2D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    top: 20px;
+    color: white;
+    transition: 
+        color 0.2s ease, 
+        background-color 0.2s ease, 
+        box-shadow 0.2s ease;
+}
+.btn:hover {
+    background-color: #353436;
+    box-shadow:
+        0 0 5px #2D2D2D,
+        0 0 5px #2d2d2d,    
+        inset 0 0 5px #2D2D2D;
+}
+.cost{
+    color: rgb(100, 100, 100);
+    font-size: 1.5vh;
+}
+
+.rightc{
+    position: fixed;
+    background-color: #212023;
+    box-shadow:
+        0 0 5px #2D2D2D,
+        0 0 5px #2d2d2d,    
+        inset 0 0 5px #2D2D2D;
+    width: 30vw;
+    height: 51vh;
+    left: 68vw;
+    top: 25vh;
+}
+
+.tab{
+    color: rgb(100, 100, 100);
+    font-size: 2vh;
+    padding-left: 15px;
+}
+.tabd{
+    font-weight: bold;
+    color: rgb(226, 226, 226);
+    font-size: 3vh;
+    padding-left: 50px;
+}
+
+.sname{
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    font-size: 5vh;
+    padding-left: 15px;
+}
+
+.colors{
+    width: 75%;
+    height: 30%;
+    margin-left: 20%;
+
+}
+
+.color-box {
+    width: 13%;
+    aspect-ratio: 1 / 1;
+    float: left;
+    margin-left: 2%;
+    margin-top: 2%;
+    border-radius: 5px;
+        box-shadow:
+        0 0 5px #2D2D2D,
+        0 0 5px #2d2d2d,    
+        inset 0 0 5px #2D2D2D;
+    cursor: pointer;
+}
+
+.white{background-color: white;} 
+.black{background-color: black;}
+.grey{background-color: grey;}
+
+.blue{background-color: rgb(50, 81, 219);}
+.red{background-color: rgb(187, 13, 13);}
+.green{background-color: rgb(12, 114, 55);}
+
+.pink{background-color: rgb(197, 86, 182);}
+.yellow{background-color: rgb(168, 196, 12);}
+.orange{background-color: rgb(190, 118, 24);}
+.sand{background-color: rgb(97, 102, 54);}
+
+
+.buy{
+    color: rgb(185, 185, 185);
+    width: 60%;
+    margin-left: 20%;
+    cursor: pointer;
+    height: 3vh;
+    font-size: 2.8vh;
+    text-align: center;
+    background-color: #212023;
+    box-shadow:
+        0 0 5px #2D2D2D,
+        0 0 5px #2d2d2d,    
+        inset 0 0 5px #2D2D2D;
+    transition: 
+        color 0.2s ease, 
+        background-color 0.2s ease, 
+        box-shadow 0.2s ease;
+}
+.buy:hover{
+    color: rgb(255, 255, 255);
+    background-color: #343336;
+    box-shadow:
+        0 0 7px #2D2D2D,
+        0 0 7px #2d2d2d,    
+        inset 0 0 7px #2D2D2D;
+}
+
+.bm{
+    color: rgb(255, 255, 255);
+    background-color: #343336;
+    box-shadow:
+        0 0 7px #2D2D2D,
+        0 0 7px #2d2d2d,    
+        inset 0 0 7px #2D2D2D;
+    height: 15vh;
+    width: 25vw;
+    margin-left: 37vw;
+    margin-top: 45vh;
+    font-size: 4vh;
+    text-align: center;
+}
+
+.buybtn{
+    color: rgb(219, 219, 219);
+    background-color: #212023;
+    box-shadow:
+        0 0 5px #2D2D2D,
+        0 0 5px #2d2d2d,    
+        inset 0 0 5px #2D2D2D;
+    transition: 
+        color 0.2s ease, 
+        background-color 0.2s ease, 
+        box-shadow 0.2s ease;
+    cursor:pointer ;
+}
+
+.buybtn:hover{
+    color: rgb(255, 255, 255);
+    background-color: #343336;
+    box-shadow:
+        0 0 7px #2D2D2D,
+        0 0 7px #2d2d2d,    
+        inset 0 0 7px #2D2D2D;
+}
